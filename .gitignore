@@ -1,0 +1,46 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Generated files
+*.engine
+*.o
+*.so
+*.a
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.clangd/
+.cache/
+
+# Output files
+output_*.jpg
+output_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+venv/
+env/
+
+# Model files (large binaries)
+*.onnx
+*.engine
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Profiling data
+*.prof
+*.profraw
